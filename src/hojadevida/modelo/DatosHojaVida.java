@@ -18,7 +18,7 @@ public class DatosHojaVida {
     private String perfil = "Interesado en el desarrollo de software y la innovación digital, enfocada en mejorar mis habilidades en sistemas y redes.";
     private String experiencia = "2024-2025\n[Cargo] - [Empresa]\n[Ciudad]";
     
-    private String educacion = "2020-2025\n[Carrera] - [Universidad]\n[Ciudad]";
+    private String educacion = "2020-2025\n[ingenieria informatica] - [Unimayor]\n[Popayan]";
     private String[] areasInteres = {"Estructura de Datos", "Algoritmos", "Ingeniería de Software"};
     private String proyectos = "• [Nombre del proyecto] - [Breve descripción]";
     // =================================================
